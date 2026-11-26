@@ -98,6 +98,30 @@ Attach all these components into a single Microsoft Word document or submit a zi
 
 
 
+HashSet might be a good option
 
+Example from 12.4 in Zybooks
+
+
+A HashSet's add(), remove(), and contains() methods add an item, remove an item, and check if an item exists within the set.
+
+import java.util.HashSet;
+
+public class BookCollection {
+   public static void main(String[] args) {
+      HashSet<String> ownedBooks = new HashSet<String>();
+
+      ownedBooks.add("A Tale of Two Cities");
+      ownedBooks.add("The Lord of the Rings");
+
+      System.out.println("Contains \"A Tale of Two Cities\": " +
+                         ownedBooks.contains("A Tale of Two Cities"));
+
+      ownedBooks.remove("The Lord of the Rings");
+
+      System.out.println("Contains \"The Lord of the Rings\": " +
+                         ownedBooks.contains("The Lord of the Rings"));
+   }
+}
 
 
