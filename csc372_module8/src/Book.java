@@ -15,6 +15,13 @@ public class Book {
 		pageCount = 0;
 	}
 	
+	public Book (int id, String title, String author, double isbn, int pageCount) {
+		this.id = id;
+		this.title = title;
+		this.author = author;
+		this.isbn = isbn;
+		this.pageCount = pageCount;
+	}	
 	
 	
 }
