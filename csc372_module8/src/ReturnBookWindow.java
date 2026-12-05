@@ -47,7 +47,7 @@ public class ReturnBookWindow extends JFrame {
 				
 		//Button to add book to inventory ------------------------------------
 		returnBookButton = AddJButton.jButton(returnBookButton, new ReturnBookActions(this), jPanel, panelConst,
-				"Borrow book",
+				"Return book",
 				0, 6, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		

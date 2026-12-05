@@ -22,7 +22,7 @@ public class Actions implements ActionListener{
 		} else if (e.getSource() == mainWindow.borrowBookMenuItem) {
 			new BorrowBookWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.returnBookMenuItem) {
-			
+			new ReturnBookWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.searchTitleMenuItem) {
 			
 		} else if (e.getSource() == mainWindow.printAllBooksMenuItem) {

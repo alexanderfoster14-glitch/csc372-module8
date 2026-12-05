@@ -24,25 +24,25 @@ public class ReturnBookActions implements ActionListener {
 
 				int bookID = Integer.parseInt(id);
 				
-				Book bookToBorrow = null;
+				Book bookToReturn = null;
 				
-				for (Book book : Library.LibraryInventory) {
+				for (Book book : Library.LibraryLendingInventory) {
 				    if (book.getId() == bookID) {
-				        bookToBorrow = book;
+				        bookToReturn = book;
 				        break;
 				    }
 				}
 				
-				if (bookToBorrow == null) {
-				    throw new IllegalArgumentException("No book found with that ID.");
+				if (bookToReturn == null) {
+				    throw new IllegalArgumentException("No borrowed book found with that ID.");
 				}
 				
-				Library.LibraryInventory.remove(bookToBorrow);
-				Library.LibraryLendingInventory.add(bookToBorrow);
+				Library.LibraryInventory.add(bookToReturn);
+				Library.LibraryLendingInventory.remove(bookToReturn);
 				
 				//Testing
-				System.out.println("Book moved to Lending Inventory");
-				bookToBorrow.printBookInfo();
+				System.out.println("Book moved to Inventory");
+				bookToReturn.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				System.out.println("ID must contain valid integers.");
