@@ -29,6 +29,8 @@ public class Actions implements ActionListener{
 			Inventory.printAll(Library.LibraryInventory);		
 		} else if (e.getSource() == mainWindow.exitMenuItem) {
 			System.exit(0);
+		} else if (e.getSource() == mainWindow.helpMenuItem) {
+			new HelpWindow(mainWindow);
 		}
 		
 	}
