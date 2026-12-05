@@ -12,6 +12,8 @@ public class SearchTitleWindow extends JFrame {
 	JTextArea titleTextArea;
 	JButton searchTitleButton;
 	JTextArea instructionsTextArea;
+	JLabel searchResultsLabel;
+	JTextArea searchResultsTextArea;
 	
 	public SearchTitleWindow(CreateMainWindow mainWindow) {
 		setTitle("Search for a book within the library's inventory");		//Set the frame's title
@@ -30,11 +32,11 @@ public class SearchTitleWindow extends JFrame {
 		
 		//Instructions ---------------------------------------------------
 		instructionsTextArea = AddJTextArea.jTextArea(instructionsTextArea, jPanel, panelConst,
-				"Enter book title in field below", false,
+				"Enter book title to search for in field below", false,
 				0, 0, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		//ID Information ---------------------------------------------------
+		//Title search Information ---------------------------------------------------
 		titleLabel = AddJLabel.jLabel(titleLabel, jPanel, panelConst,
 				"Title: ",
 				0, 1, 1, GridBagConstraints.NONE,
@@ -48,9 +50,19 @@ public class SearchTitleWindow extends JFrame {
 		//Button to add book to inventory ------------------------------------
 		searchTitleButton = AddJButton.jButton(searchTitleButton, new SearchTitleActions(this), jPanel, panelConst,
 				"Search",
-				0, 6, 2, GridBagConstraints.NONE,
+				0, 2, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
+		//Title search results information ---------------------------------------------------
+		searchResultsLabel = AddJLabel.jLabel(searchResultsLabel, jPanel, panelConst,
+				"Results: ",
+				0, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		searchResultsTextArea = AddJTextArea.jTextArea(searchResultsTextArea, jPanel, panelConst,
+				"Search results will populate here", false,
+				1, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);		
 		
 		//pack();				//Auto size the program to fit everything
 		setSize(600, 400);
