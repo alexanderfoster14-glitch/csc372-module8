@@ -26,6 +26,8 @@ You may implement additional helper methods such as getMainInventoryCount()to re
 These methods can also assist in handling edge cases, such as when a user attempts to return a book even though no books have been lent out.
  */
 
+import java.util.ArrayList;
+
 public class Inventory {
 	
 	public void addBook() {
@@ -40,12 +42,19 @@ public class Inventory {
 		
 	}
 	
-	public static void printAll() {
-		
+	public static void printAll(ArrayList<Book>arrayList) {
+		for(Book book : arrayList) {
+			System.out.print(book);
+		}
 	}
 	
 	public void searchByTitle(String title) {
 		
+	}
+	
+	//Returns the size of a the ArrayList<Book>
+	public int getMainInventoryCount(ArrayList<Book>arrayList) {
+		return arrayList.size();
 	}
 	
 }
