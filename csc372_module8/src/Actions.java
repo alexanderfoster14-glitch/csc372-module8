@@ -17,13 +17,13 @@ public class Actions implements ActionListener{
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == window.addBookMenuItem) {
 			
-		} else if (e.getSource() == window.borrowBookButton) {
+		} else if (e.getSource() == window.borrowBookMenuItem) {
 			
-		} else if (e.getSource() == window.returnBookButton) {
+		} else if (e.getSource() == window.returnBookMenuItem) {
 			
-		} else if (e.getSource() == window.searchBookTitleButton) {
+		} else if (e.getSource() == window.searchTitleMenuItem) {
 			
-		} else if (e.getSource() == window.printBooksButton) {
+		} else if (e.getSource() == window.printAllBooksMenuItem) {
 			
 		}
 		else if (e.getSource() == window.exitMenuItem) {
