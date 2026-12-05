@@ -45,6 +45,12 @@ public class AddBookActions implements ActionListener {
 				int bookID = Integer.parseInt(id);
 				int bookPageCount = Integer.parseInt(pageCount);
 				
+				for (Book book : Library.LibraryInventory) {
+				    if (book.getId() == bookID) {
+				        throw new IllegalArgumentException("Book ID already exists.");
+				    }
+				}
+				
 				Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
 				
 				Library.LibraryInventory.add(newBook);
