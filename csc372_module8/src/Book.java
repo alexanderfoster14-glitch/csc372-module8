@@ -3,7 +3,7 @@ public class Book {
 	int id;
 	String title;
 	String author;
-	double isbn;
+	String isbn;
 	int pageCount;
 	
 	//Constructors ---------------------------------------
@@ -12,11 +12,11 @@ public class Book {
 		id = 0;
 		title = null;
 		author = null;
-		isbn = 0.0;
+		isbn = null;
 		pageCount = 0;
 	}
 	
-	public Book (int id, String title, String author, double isbn, int pageCount) {
+	public Book (int id, String title, String author, String isbn, int pageCount) {
 		this.id = id;
 		this.title = title;
 		this.author = author;
@@ -37,7 +37,7 @@ public class Book {
 		return author;
 	}
 	
-	public double getIsbn() {
+	public String getIsbn() {
 		return isbn;
 	}
 	
@@ -58,7 +58,7 @@ public class Book {
 		this.author = author;
 	}
 	
-	public void setIsbn(double isbn) {
+	public void setIsbn(String isbn) {
 		this.isbn = isbn;
 	}
 	
