@@ -55,45 +55,45 @@ public class AddBookWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		//Title Information ---------------------------------------------------
-		titleLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+		titleLabel = AddJLabel.jLabel(titleLabel, jPanel, panelConst,
 				"Title: ",
 				0, 2, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		titleTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+		titleTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
 				"Enter book title here", true,
 				1, 2, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Author Information ---------------------------------------------------
-		authorLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+		authorLabel = AddJLabel.jLabel(authorLabel, jPanel, panelConst,
 				"Author: ",
 				0, 3, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		authorTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+		authorTextArea = AddJTextArea.jTextArea(authorTextArea, jPanel, panelConst,
 				"Enter book Author here", true,
 				1, 3, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//ISBN Information ---------------------------------------------------
-		isbnLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+		isbnLabel = AddJLabel.jLabel(isbnLabel, jPanel, panelConst,
 				"ISBN: ",
 				0, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		isbnTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+		isbnTextArea = AddJTextArea.jTextArea(isbnTextArea, jPanel, panelConst,
 				"Enter book ISBN here", true,
 				1, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Page Count Information ---------------------------------------------------
-		pageCountLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+		pageCountLabel = AddJLabel.jLabel(pageCountLabel, jPanel, panelConst,
 				"Page Count: ",
 				0, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		pageCountTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+		pageCountTextArea = AddJTextArea.jTextArea(pageCountTextArea, jPanel, panelConst,
 				"Enter book page count here", true,
 				1, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
