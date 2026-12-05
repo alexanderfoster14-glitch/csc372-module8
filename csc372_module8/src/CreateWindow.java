@@ -25,6 +25,7 @@ public class CreateWindow extends JFrame {
 	JMenuItem searchTitleMenuItem;
 	JMenuItem printAllBooksMenuItem;
 	JMenuItem exitMenuItem;
+	JMenuItem helpMenuItem;
 	
 	public CreateWindow() {
 		setTitle("Library");							//Set the frame's title
@@ -68,6 +69,9 @@ public class CreateWindow extends JFrame {
 		
 		//Create and Add "Help" Menu -----------------------------------------
 		helpMenu = AddJMenu.addJMenu("Help");
+		
+		helpMenuItem = AddJMenuItem.addJMenuItem("Detailed Help", this);
+		helpMenu.add(helpMenuItem);
 		
 		//Add Menu to window -------------------------------------------------
 		jMenuBar.add(optionMenu);

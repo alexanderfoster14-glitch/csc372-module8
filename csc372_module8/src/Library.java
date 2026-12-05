@@ -3,9 +3,9 @@ import java.util.ArrayList;
 public class Library {
 	public static void main(String[] args) {
 		//Create ArrayList for Inventory of type Book
-		ArrayList<Book> Inventory = new ArrayList<>();
+		ArrayList<Book> LibraryInventory = new ArrayList<>();
 		
-		new PopulateTestInfo(Inventory);
+		new PopulateTestInfo(LibraryInventory);
 		
 		new CreateWindow();
 	}

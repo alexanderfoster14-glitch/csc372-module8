@@ -27,5 +27,25 @@ These methods can also assist in handling edge cases, such as when a user attemp
  */
 
 public class Inventory {
-
+	
+	public void addBook() {
+		
+	}
+	
+	public void borrowBook() {
+		
+	}
+	
+	public void returnBook() {
+		
+	}
+	
+	public static void printAll() {
+		
+	}
+	
+	public void searchByTitle(String title) {
+		
+	}
+	
 }
