@@ -29,9 +29,9 @@ public class SearchTitleActions implements ActionListener {
 				
 			    // Display the results
 			    if (searchResults.isEmpty()) {
-			    	System.out.println("No books found matching: " + searchTitle);
+			    	System.out.println("No books found matching: \"" + searchTitle + "\"");
 			    } else {
-			    	System.out.println("Search results for: " + searchTitle);
+			    	System.out.println("Search results for: \"" + searchTitle + "\"");
 			    	Inventory.printAll(searchResults);
 			    }
 			    
