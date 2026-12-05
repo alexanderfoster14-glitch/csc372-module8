@@ -17,9 +17,16 @@ public class AddBookActions implements ActionListener {
 			//Add new Book to ArrayList
 			Library.LibraryInventory.add(new Book());
 			//Get and add ID
+			
 			//Get and add Title
+			String title = addBookWindow.titleTextArea.getText();
+			
 			//Get and add Author
+			String author = addBookWindow.authorTextArea.getText();
+			
 			//Get and add ISBN
+			String isbn = addBookWindow.isbnTextArea.getText();
+			
 			//Get and add Page Count
 		}
 	}
