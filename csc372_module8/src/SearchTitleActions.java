@@ -23,7 +23,9 @@ public class SearchTitleActions implements ActionListener {
 			        throw new IllegalArgumentException("Book title search cannot be empty.");
 			    }
 				
-			    ArrayList<Book> searchResults = Inventory.searchByTitle(searchTitle.trim(), Library.LibraryInventory);
+			    Inventory inventory = new Inventory();
+			    
+			    ArrayList<Book> searchResults = inventory.searchByTitle(searchTitle.trim(), Library.LibraryInventory);
 				
 			    // Display the results
 			    if (searchResults.isEmpty()) {
