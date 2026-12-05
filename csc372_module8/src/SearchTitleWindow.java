@@ -14,7 +14,7 @@ public class SearchTitleWindow extends JFrame {
 	JTextArea instructionsTextArea;
 	
 	public SearchTitleWindow(CreateMainWindow mainWindow) {
-		setTitle("Return a Book to the Library");		//Set the frame's title
+		setTitle("Search for a book within the library's inventory");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
 		
 		setLayout(new GridBagLayout());
@@ -29,7 +29,7 @@ public class SearchTitleWindow extends JFrame {
 		add(jPanel, panelConst);
 		
 		//Instructions ---------------------------------------------------
-		instructionsTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
+		instructionsTextArea = AddJTextArea.jTextArea(instructionsTextArea, jPanel, panelConst,
 				"Enter book title in field below", false,
 				0, 0, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
@@ -47,7 +47,7 @@ public class SearchTitleWindow extends JFrame {
 				
 		//Button to add book to inventory ------------------------------------
 		searchTitleButton = AddJButton.jButton(searchTitleButton, new SearchTitleActions(this), jPanel, panelConst,
-				"Return book",
+				"Search",
 				0, 6, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
