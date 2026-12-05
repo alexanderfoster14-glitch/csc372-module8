@@ -1,5 +1,6 @@
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.util.ArrayList;
 
 public class SearchTitleActions implements ActionListener {
 	
@@ -22,22 +23,16 @@ public class SearchTitleActions implements ActionListener {
 			        throw new IllegalArgumentException("Book title search cannot be empty.");
 			    }
 				
-			    //Search functionality
-				for (Book book : Library.LibraryInventory) {
-					//Search method?
-
-				}
+			    ArrayList<Book> searchResults = Inventory.searchByTitle(searchTitle.trim(), Library.LibraryInventory);
 				
-				//if (bookToReturn == null) {
-				//    throw new IllegalArgumentException("No borrowed book found with that ID.");
-				//}
-				
-				//Testing
-				//System.out.println("Book title found/not found");
-				//bookToReturn.printBookInfo();
+			    // Display the results
+			    if (searchResults.isEmpty()) {
+			    	System.out.println("No books found matching: " + searchTitle);
+			    } else {
+			    	System.out.println("Search results for: " + searchTitle);
+			    	Inventory.printAll(searchResults);
+			    }
 			    
-			} catch (NumberFormatException error) {
-				System.out.println("Title must contain valid characters.");
 			} catch (IllegalArgumentException error) {
 			    System.out.println(error.getMessage());
 			}
