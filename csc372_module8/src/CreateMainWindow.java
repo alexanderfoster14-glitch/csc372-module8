@@ -29,7 +29,7 @@ public class CreateMainWindow extends JFrame {
 	JMenuItem exitMenuItem;
 	JMenuItem helpMenuItem;
 	
-	public CreateMainWindow(ArrayList<Book> libraryInventory) {
+	public CreateMainWindow() {
 		setTitle("Library");							//Set the frame's title
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
 		
