@@ -24,10 +24,17 @@ public class BorrowBookActions implements ActionListener {
 
 				int bookID = Integer.parseInt(id);
 				
+				Book bookToBorrow = null;
+				
 				for (Book book : Library.LibraryInventory) {
 				    if (book.getId() == bookID) {
-				        throw new IllegalArgumentException("Book ID already exists.");
+				        bookToBorrow = book;
+				        break;
 				    }
+				}
+				
+				if (bookToBorrow == null) {
+				    throw new IllegalArgumentException("No book found with that ID.");
 				}
 				
 				//BorrowedBook borrowedBook = new BorrowedBook(bookID, title, author, isbn, bookPageCount);
@@ -35,8 +42,8 @@ public class BorrowBookActions implements ActionListener {
 				//Library.LibraryInventory.add(newBook);
 				
 				//Testing
-				System.out.println("Book borrowed");
-				//borrowedBook.printBookInfo();
+				System.out.println("Book found:");
+				bookToBorrow.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				System.out.println("ID must contain valid integers.");

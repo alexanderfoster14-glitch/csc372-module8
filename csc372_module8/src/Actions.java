@@ -20,7 +20,7 @@ public class Actions implements ActionListener{
 		if (e.getSource() == mainWindow.addBookMenuItem) {
 			new AddBookWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.borrowBookMenuItem) {
-			
+			new BorrowBookWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.returnBookMenuItem) {
 			
 		} else if (e.getSource() == mainWindow.searchTitleMenuItem) {
