@@ -13,9 +13,9 @@ public class AddBookWindow extends JFrame {
 	JTextArea idTextArea;
 	JButton addBookButton;
 	
-	public AddBookWindow() {
+	public AddBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Add a New Book to the Library");		//Set the frame's title
-		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
+		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
 		
 		setLayout(new GridBagLayout());
 		
@@ -38,8 +38,9 @@ public class AddBookWindow extends JFrame {
 				"Program message", true,
 				1, 0, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
-		addBookButton = AddJButton.jButton(addBookButton, this, jPanel, panelConst,
+				
+		//Button to add book to inventory ------------------------------------
+		addBookButton = AddJButton.jButton(addBookButton, addBookWindow, jPanel, panelConst,
 				"Add New Book",
 				0, 1, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
