@@ -25,7 +25,11 @@ public class AddBookActions implements ActionListener {
 			
 			Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
 		
-		
+			Library.LibraryInventory.add(newBook);
+			
+			//Testing
+			System.out.println("New book added");
+			newBook.printBookInfo();
 		}
 	}
 	
