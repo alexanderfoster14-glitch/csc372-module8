@@ -12,22 +12,20 @@ public class AddBookActions implements ActionListener {
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == addBookWindow.addBookButton) {
-			//Do stuff
 			//Check if book ID is duplicate
-			//Add new Book to ArrayList
-			Library.LibraryInventory.add(new Book());
-			//Get and add ID
 			
-			//Get and add Title
+			String id = addBookWindow.idTextArea.getText();
 			String title = addBookWindow.titleTextArea.getText();
-			
-			//Get and add Author
 			String author = addBookWindow.authorTextArea.getText();
-			
-			//Get and add ISBN
 			String isbn = addBookWindow.isbnTextArea.getText();
+			String pageCount = addBookWindow.pageCountTextArea.getText();
+		
+			int bookID = Integer.parseInt(id);
+			int bookPageCount = Integer.parseInt(pageCount);
 			
-			//Get and add Page Count
+			Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
+		
+		
 		}
 	}
 	
