@@ -6,7 +6,7 @@ public class AddJMenuItem {
 		JMenuItem jMenuItem = new JMenuItem(jMenuItemName);
 		
 		Actions action = new Actions(window);
-		jMenuItem.addActionListener(action);		
+		jMenuItem.addActionListener(action);
 		
 		return jMenuItem;
 		

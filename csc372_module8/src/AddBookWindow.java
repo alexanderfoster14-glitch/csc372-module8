@@ -12,6 +12,15 @@ public class AddBookWindow extends JFrame {
 	JLabel idLabel;
 	JTextArea idTextArea;
 	JButton addBookButton;
+	JTextArea instructionsTextArea;
+	JLabel titleLabel;
+	JTextArea titleTextArea;
+	JLabel authorLabel;
+	JTextArea authorTextArea;
+	JLabel isbnLabel;
+	JTextArea isbnTextArea;
+	JLabel pageCountLabel;
+	JTextArea pageCountTextArea;
 	
 	public AddBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Add a New Book to the Library");		//Set the frame's title
@@ -28,21 +37,71 @@ public class AddBookWindow extends JFrame {
 		panelConst.gridy = 0;
 		add(jPanel, panelConst);
 		
-		//Program Message ---------------------------------------------------
+		//Instructions ---------------------------------------------------
+		instructionsTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+				"Enter book information in fields below", false,
+				0, 0, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//ID Information ---------------------------------------------------
 		idLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
-				"Program message:",
-				0, 0, 1, GridBagConstraints.NONE,
+				"ID: ",
+				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		idTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
-				"Program message", true,
-				1, 0, 1, GridBagConstraints.NONE,
+				"Enter book id here", true,
+				1, 1, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//Title Information ---------------------------------------------------
+		titleLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+				"Title: ",
+				0, 2, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		titleTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+				"Enter book title here", true,
+				1, 2, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//Author Information ---------------------------------------------------
+		authorLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+				"Author: ",
+				0, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		authorTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+				"Enter book Author here", true,
+				1, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//ISBN Information ---------------------------------------------------
+		isbnLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+				"ISBN: ",
+				0, 4, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		isbnTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+				"Enter book ISBN here", true,
+				1, 4, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//Page Count Information ---------------------------------------------------
+		pageCountLabel = AddJLabel.jLabel(idLabel, jPanel, panelConst,
+				"Page Count: ",
+				0, 5, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		pageCountTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
+				"Enter book page count here", true,
+				1, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 				
 		//Button to add book to inventory ------------------------------------
-		addBookButton = AddJButton.jButton(addBookButton, addBookWindow, jPanel, panelConst,
+		addBookButton = AddJButton.jButton(addBookButton, new AddBookActions(this), jPanel, panelConst,
 				"Add New Book",
-				0, 1, 2, GridBagConstraints.NONE,
+				0, 6, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		

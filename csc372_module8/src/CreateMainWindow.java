@@ -2,6 +2,8 @@
 
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
+import java.util.ArrayList;
+
 import javax.swing.JButton;
 import javax.swing.JFormattedTextField;
 import javax.swing.JFrame;
@@ -27,7 +29,7 @@ public class CreateMainWindow extends JFrame {
 	JMenuItem exitMenuItem;
 	JMenuItem helpMenuItem;
 	
-	public CreateMainWindow() {
+	public CreateMainWindow(ArrayList<Book> libraryInventory) {
 		setTitle("Library");							//Set the frame's title
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
 		

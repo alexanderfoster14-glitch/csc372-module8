@@ -2,6 +2,7 @@
 
 import java.awt.GridBagConstraints;
 import java.awt.Insets;
+import java.awt.event.ActionListener;
 
 import javax.swing.JButton;
 import javax.swing.JPanel;
@@ -20,7 +21,7 @@ public class AddJButton {
 	 */
 	public static JButton jButton (
 			JButton jButton,
-			CreateMainWindow window,
+			ActionListener actionListener,
 			JPanel jPanel,
 			GridBagConstraints gridBagConstraints,
 			String buttonString,
@@ -33,8 +34,7 @@ public class AddJButton {
 			int insetBottom,
 			int insetRight) {
 		jButton = new JButton(buttonString);
-		Actions actions = new Actions(window);
-		jButton.addActionListener(actions);
+		jButton.addActionListener(actionListener);
 		gridBagConstraints.gridx = gridx;
 		gridBagConstraints.gridy = gridy;
 		gridBagConstraints.gridwidth = gridwidth;

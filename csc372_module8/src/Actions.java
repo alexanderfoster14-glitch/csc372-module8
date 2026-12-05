@@ -8,11 +8,9 @@ import javax.swing.JButton;
 public class Actions implements ActionListener{
 	
 	private CreateMainWindow mainWindow;
-	private AddBookWindow addBookWindow;
 	
-	public Actions(CreateMainWindow mainWindow, AddBookWindow addBookWindow) {
+	public Actions(CreateMainWindow mainWindow) {
 		this.mainWindow = mainWindow;
-		this.addBookWindow = addBookWindow;
 	}
 	
 	@Override
@@ -31,10 +29,6 @@ public class Actions implements ActionListener{
 			Inventory.printAll(Library.LibraryInventory);		
 		} else if (e.getSource() == mainWindow.exitMenuItem) {
 			System.exit(0);
-		}
-		
-		//Pop-up window buttons
-		else if (e.getSource() == addBookWindow.addBookButton) {
 		}
 		
 	}
