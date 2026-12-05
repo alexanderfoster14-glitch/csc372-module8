@@ -95,7 +95,8 @@ public class CreateMainWindow extends JFrame {
 				1, 7, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		pack();				//Auto size the program to fit everything
+		//pack();				//Auto size the program to fit everything
+		setSize(600, 400);
 		setVisible(true);
 	}
 }

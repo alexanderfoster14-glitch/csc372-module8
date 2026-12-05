@@ -167,6 +167,44 @@ public class AddJTextArea {
 		gridBagConstraints.insets = new Insets(insetTop, insetLeft, insetBottom, insetRight);
 		jPanel.add(outputArea, gridBagConstraints);
 		
-		return jTextArea;
+		return jTextArea;		
+	}
+	
+	/* Create and return a JTextArea when you know the:
+	 *	JPanel it is being added to
+	 *	GridBagConstraints the added area follows formatting of
+	 *	String of text that is added to the text area
+	 *  Set String as editable or not
+	 *	GridX and GridY constraints
+	 *	GridWidth constraint
+	 *	Fill constraint
+	 *	Insets
+	 */	
+	public static JTextArea jTextArea (
+			JTextArea jTextArea,
+			JPanel jPanel,
+			GridBagConstraints gridBagConstraints,
+			String textString,
+			boolean setEditable,
+			int gridx,
+			int gridy,
+			int gridwidth,
+			int fill,
+			int insetTop,
+			int insetLeft,
+			int insetBottom,
+			int insetRight) {
+		
+		JTextArea outputArea = new JTextArea();
+		outputArea.setText(textString);
+		outputArea.setEditable(setEditable);
+		gridBagConstraints.gridx = gridx;
+		gridBagConstraints.gridy = gridy;
+		gridBagConstraints.gridwidth = gridwidth;
+		gridBagConstraints.fill = fill;
+		gridBagConstraints.insets = new Insets(insetTop, insetLeft, insetBottom, insetRight);
+		jPanel.add(outputArea, gridBagConstraints);
+		
+		return jTextArea;		
 	}
 }

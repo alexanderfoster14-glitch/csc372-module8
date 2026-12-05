@@ -16,7 +16,7 @@ public class Actions implements ActionListener{
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == window.addBookMenuItem) {
-			
+			new AddBookWindow();
 		} else if (e.getSource() == window.borrowBookMenuItem) {
 			
 		} else if (e.getSource() == window.returnBookMenuItem) {
