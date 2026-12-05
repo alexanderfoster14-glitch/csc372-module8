@@ -9,6 +9,6 @@ public class Library {
 		//ArrayList<Book> LibraryInventory = new ArrayList<>();
 		new PopulateTestInfo(LibraryInventory);
 		
-		new CreateWindow();
+		new CreateMainWindow();
 	}
 }

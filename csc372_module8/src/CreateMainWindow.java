@@ -13,7 +13,7 @@ import javax.swing.JPanel;
 import javax.swing.JTextArea;
 import javax.swing.JTextField;
 
-public class CreateWindow extends JFrame {
+public class CreateMainWindow extends JFrame {
 	JTextArea programMessageField;
 	JLabel programMessageLabel;
 	JMenuBar jMenuBar;
@@ -27,7 +27,7 @@ public class CreateWindow extends JFrame {
 	JMenuItem exitMenuItem;
 	JMenuItem helpMenuItem;
 	
-	public CreateWindow() {
+	public CreateMainWindow() {
 		setTitle("Library");							//Set the frame's title
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
 		

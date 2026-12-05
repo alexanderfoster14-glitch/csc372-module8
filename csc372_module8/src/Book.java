@@ -69,11 +69,11 @@ public class Book {
 	//Additional Methods ---------------------------------------
 	public void printBookInfo() {
 		System.out.println("Book Info");
-		System.out.println("ID: " + id + "/n"
-				+ "Title: " + title + "/n"
-				+ "Author: " + author + "/n"
-				+ "ISBN: " + isbn + "/n"
-				+ "Page Count: " + pageCount + "/n");
+		System.out.println("ID: " + id + "\n"
+				+ "Title: " + title + "\n"
+				+ "Author: " + author + "\n"
+				+ "ISBN: " + isbn + "\n"
+				+ "Page Count: " + pageCount + "\n");
 	}
 	
 	

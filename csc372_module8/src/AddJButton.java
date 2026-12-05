@@ -20,7 +20,7 @@ public class AddJButton {
 	 */
 	public static JButton jButton (
 			JButton jButton,
-			CreateWindow window,
+			CreateMainWindow window,
 			JPanel jPanel,
 			GridBagConstraints gridBagConstraints,
 			String buttonString,

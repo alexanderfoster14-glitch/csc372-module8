@@ -44,7 +44,7 @@ public class Inventory {
 	
 	public static void printAll(ArrayList<Book>arrayList) {
 		for(Book book : arrayList) {
-			System.out.print(book);
+			book.printBookInfo();
 		}
 	}
 	

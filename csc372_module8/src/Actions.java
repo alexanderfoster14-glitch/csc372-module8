@@ -7,9 +7,9 @@ import javax.swing.JButton;
 
 public class Actions implements ActionListener{
 	
-	private CreateWindow window;
+	private CreateMainWindow window;
 	
-	public Actions(CreateWindow window) {
+	public Actions(CreateMainWindow window) {
 		this.window = window;
 	}
 	
