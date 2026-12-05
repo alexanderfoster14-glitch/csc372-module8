@@ -15,7 +15,7 @@ public class Actions implements ActionListener{
 	
 	@Override
 	public void actionPerformed(ActionEvent e) {
-		if (e.getSource() == window.addBookButton) {
+		if (e.getSource() == window.addBookMenuItem) {
 			
 		} else if (e.getSource() == window.borrowBookButton) {
 			
@@ -26,7 +26,7 @@ public class Actions implements ActionListener{
 		} else if (e.getSource() == window.printBooksButton) {
 			
 		}
-		else if (e.getSource() == window.exitButton) {
+		else if (e.getSource() == window.exitMenuItem) {
 			System.exit(0);
 		}
 	}

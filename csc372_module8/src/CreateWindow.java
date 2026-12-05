@@ -6,6 +6,9 @@ import javax.swing.JButton;
 import javax.swing.JFormattedTextField;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
+import javax.swing.JMenu;
+import javax.swing.JMenuBar;
+import javax.swing.JMenuItem;
 import javax.swing.JPanel;
 import javax.swing.JTextArea;
 import javax.swing.JTextField;
@@ -24,8 +27,15 @@ public class CreateWindow extends JFrame {
 	JLabel searchByTitleLabel;
 	JLabel printAllBooksLabel;
 	JLabel programMessageLabel;
-	
-	private JLabel productSumTotalLabel;
+	JMenuBar jMenuBar;
+	JMenu optionMenu;
+	JMenu helpMenu;
+	JMenuItem addBookMenuItem;
+	JMenuItem borrowBookMenuItem;
+	JMenuItem returnBookMenuItem;
+	JMenuItem searchTitleMenuItem;
+	JMenuItem printAllBooksMenuItem;
+	JMenuItem exitMenuItem;
 	
 	public CreateWindow() {
 		setTitle("Library");							//Set the frame's title
@@ -42,9 +52,37 @@ public class CreateWindow extends JFrame {
 		panelConst.gridy = 0;
 		add(jPanel, panelConst);
 		
+		//Create and Add Top Menu Bar --------------------------------------
+		jMenuBar = AddJMenuBar.addJMenuBar();
+		
+		//Create and Add "Options" Menu --------------------------------------
+		optionMenu = AddJMenu.addJMenu("Options");
+		
+		//Add menu item to "Options" Menu
+		addBookMenuItem = AddJMenuItem.addJMenuItem("Add Book");
+		optionMenu.add(addBookMenuItem);
+		borrowBookMenuItem = AddJMenuItem.addJMenuItem("Borrow Book");
+		optionMenu.add(borrowBookMenuItem);
+		returnBookMenuItem = AddJMenuItem.addJMenuItem("Return Book");
+		optionMenu.add(returnBookMenuItem);
+		searchTitleMenuItem = AddJMenuItem.addJMenuItem("Search by Title");
+		optionMenu.add(searchTitleMenuItem);
+		printAllBooksMenuItem = AddJMenuItem.addJMenuItem("Print all Books");
+		optionMenu.add(printAllBooksMenuItem);
+		exitMenuItem = AddJMenuItem.addJMenuItem("Exit");
+		optionMenu.add(exitMenuItem);
+		
+		//Create and Add "Help" Menu -----------------------------------------
+		helpMenu = AddJMenu.addJMenu("Help");
+		
+		//Add Menu to window -------------------------------------------------
+		jMenuBar.add(optionMenu);
+		jMenuBar.add(helpMenu);
+		setJMenuBar(jMenuBar);
+		
 		//Instructions -----------------------------------------
 		AddJTextArea.jTextArea(jPanel, panelConst,
-				"Instructions: Select from options below.",
+				"Instructions: Select from Options tab in Menu Bar.",
 				0, 0, 2, GridBagConstraints.HORIZONTAL,
 				10, 10, 10, 10);
 		
