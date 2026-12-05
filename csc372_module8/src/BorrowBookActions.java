@@ -37,10 +37,6 @@ public class BorrowBookActions implements ActionListener {
 				    throw new IllegalArgumentException("No book found with that ID.");
 				}
 				
-				//BorrowedBook borrowedBook = new BorrowedBook(bookID, title, author, isbn, bookPageCount);
-				
-				//Library.LibraryInventory.add(newBook);
-				
 				//Testing
 				System.out.println("Book found:");
 				bookToBorrow.printBookInfo();
