@@ -37,8 +37,11 @@ public class BorrowBookActions implements ActionListener {
 				    throw new IllegalArgumentException("No book found with that ID.");
 				}
 				
+				Library.LibraryInventory.remove(bookToBorrow);
+				Library.LibraryLendingInventory.add(bookToBorrow);
+				
 				//Testing
-				System.out.println("Book found:");
+				System.out.println("Book moved to Lending Inventory");
 				bookToBorrow.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
