@@ -48,8 +48,14 @@ public class Inventory {
 		}
 	}
 	
-	public void searchByTitle(String title) {
-		
+	public ArrayList<Book> searchByTitle(String title, ArrayList<Book> Inventory) {
+		ArrayList<Book> searchResults = new ArrayList<Book>();
+		for (Book book : Inventory) {
+			if (book.getTitle().toLowerCase().contains(title.toLowerCase())) {
+	            searchResults.add(book);
+	        }
+		}
+		return searchResults;
 	}
 	
 	//Returns the size of a the ArrayList<Book>
