@@ -42,20 +42,23 @@ public class AddBookActions implements ActionListener {
 			        throw new IllegalArgumentException("Page count cannot be empty.");
 			    }
 
+				int bookID = Integer.parseInt(id);
+				int bookPageCount = Integer.parseInt(pageCount);
+				
+				Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
+				
+				Library.LibraryInventory.add(newBook);
+				
+				//Testing
+				System.out.println("New book added");
+				newBook.printBookInfo();
+			    
+			} catch (NumberFormatException error) {
+				System.out.println("ID and Page Count must contain valid integers.");
 			} catch (IllegalArgumentException error) {
 			    System.out.println(error.getMessage());
 			}
 			
-			int bookID = Integer.parseInt(id);
-			int bookPageCount = Integer.parseInt(pageCount);
-			
-			Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
-			
-			Library.LibraryInventory.add(newBook);
-			
-			//Testing
-			System.out.println("New book added");
-			newBook.printBookInfo();
 		}
 	}
 	
