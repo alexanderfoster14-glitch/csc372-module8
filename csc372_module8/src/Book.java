@@ -41,7 +41,7 @@ public class Book {
 		return isbn;
 	}
 	
-	public double getPageCount() {
+	public int getPageCount() {
 		return pageCount;
 	}
 	
