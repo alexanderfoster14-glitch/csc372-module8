@@ -205,6 +205,6 @@ public class AddJTextArea {
 		gridBagConstraints.insets = new Insets(insetTop, insetLeft, insetBottom, insetRight);
 		jPanel.add(outputArea, gridBagConstraints);
 		
-		return jTextArea;		
+		return outputArea;		
 	}
 }

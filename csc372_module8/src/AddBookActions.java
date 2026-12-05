@@ -19,12 +19,38 @@ public class AddBookActions implements ActionListener {
 			String author = addBookWindow.authorTextArea.getText();
 			String isbn = addBookWindow.isbnTextArea.getText();
 			String pageCount = addBookWindow.pageCountTextArea.getText();
-		
+			
+			try {
+
+			    if (id.trim().isEmpty()) {
+			        throw new IllegalArgumentException("Book ID cannot be empty.");
+			    }
+
+			    if (title.trim().isEmpty()) {
+			        throw new IllegalArgumentException("Book title cannot be empty.");
+			    }
+
+			    if (author.trim().isEmpty()) {
+			        throw new IllegalArgumentException("Book author cannot be empty.");
+			    }
+
+			    if (isbn.trim().isEmpty()) {
+			        throw new IllegalArgumentException("ISBN cannot be empty.");
+			    }
+
+			    if (pageCount.trim().isEmpty()) {
+			        throw new IllegalArgumentException("Page count cannot be empty.");
+			    }
+
+			} catch (IllegalArgumentException error) {
+			    System.out.println(error.getMessage());
+			}
+			
 			int bookID = Integer.parseInt(id);
 			int bookPageCount = Integer.parseInt(pageCount);
 			
 			Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
-		
+			
 			Library.LibraryInventory.add(newBook);
 			
 			//Testing
