@@ -23,7 +23,7 @@ public class AddBookWindow extends JFrame {
 	JButton exitButton;
 	
 	public AddBookWindow(CreateMainWindow mainWindow) {
-		setTitle("Add a New Book to the Library");		//Set the frame's title
+		setTitle("Add New Book to the Library");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
 		
 		setLayout(new GridBagLayout());

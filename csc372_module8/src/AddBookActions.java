@@ -14,7 +14,6 @@ public class AddBookActions implements ActionListener {
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == addBookWindow.addBookButton) {
-			//Check if book ID is duplicate
 			
 			String id = addBookWindow.idTextArea.getText();
 			String title = addBookWindow.titleTextArea.getText();
@@ -49,17 +48,19 @@ public class AddBookActions implements ActionListener {
 				
 				for (Book book : Library.LibraryInventory) {
 				    if (book.getId() == bookID) {
-				        throw new IllegalArgumentException("Book ID already exists.");
+				        throw new IllegalArgumentException("Book ID already exists in Inventory.");
+				    }
+				}
+				
+				for (Book book : Library.LibraryLendingInventory) {
+				    if (book.getId() == bookID) {
+				        throw new IllegalArgumentException("Book ID already exists in Lending Inventory.");
 				    }
 				}
 				
 				Book newBook = new Book(bookID, title, author, isbn, bookPageCount);
 				
 				Library.LibraryInventory.add(newBook);
-				
-				//Testing
-				//System.out.println("New book added");
-				//newBook.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				//System.out.println("ID and Page Count must contain valid integers.");

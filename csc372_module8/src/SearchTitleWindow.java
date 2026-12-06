@@ -5,6 +5,7 @@ import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
 
 public class SearchTitleWindow extends JFrame {
@@ -39,7 +40,7 @@ public class SearchTitleWindow extends JFrame {
 		
 		//Title search Information ---------------------------------------------------
 		titleLabel = AddJLabel.jLabel(titleLabel, jPanel, panelConst,
-				"Title: ",
+				"Title Search: ",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
@@ -57,18 +58,21 @@ public class SearchTitleWindow extends JFrame {
 		//Title search results information ---------------------------------------------------
 		searchResultsLabel = AddJLabel.jLabel(searchResultsLabel, jPanel, panelConst,
 				"Results: ",
-				0, 3, 1, GridBagConstraints.NONE,
+				0, 3, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		searchResultsTextArea = AddJTextArea.jTextArea(searchResultsTextArea, jPanel, panelConst,
-				"Search results will populate here", false,
-				1, 3, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);
+		searchResultsTextArea = new JTextArea(8, 30);
+		searchResultsTextArea.setEditable(false);
+
+		panelConst.gridx = 0;
+		panelConst.gridy = 4;
+
+		jPanel.add(new JScrollPane(searchResultsTextArea), panelConst);
 		
 		//Button to exit Add Book window ------------------------------------
 		exitButton = AddJButton.jButton(exitButton, new SearchTitleActions(this), jPanel, panelConst,
 				"Exit Search Window",
-				0, 7, 2, GridBagConstraints.NONE,
+				0, 5, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//pack();				//Auto size the program to fit everything

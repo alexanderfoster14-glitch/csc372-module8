@@ -30,12 +30,23 @@ public class SearchTitleActions implements ActionListener {
 			    ArrayList<Book> searchResults = inventory.searchByTitle(searchTitle.trim(), Library.LibraryInventory);
 				
 			    // Display the results
+			    StringBuilder resultsText = new StringBuilder();
+			    
 			    if (searchResults.isEmpty()) {
-			    	System.out.println("No books found matching: \"" + searchTitle + "\"");
+			    	resultsText.append("No matching book found.");
 			    } else {
-			    	System.out.println("Search results for: \"" + searchTitle + "\"");
-			    	Inventory.printAll(searchResults);
+			    	resultsText.append("Search results for: \"" + searchTitle + "\"\n\n");
+			        for (Book book : searchResults) {
+			        	resultsText.append("Book ID: " + book.getId() + "\n");
+			        	resultsText.append("Title: " + book.getTitle() + "\n");
+			        	resultsText.append("Author: " + book.getAuthor() + "\n");
+			        	resultsText.append("ISBN: " + book.getIsbn() + "\n");
+			        	resultsText.append("Page Count: " + book.getPageCount() + "\n");
+			        	resultsText.append("-----------------------------\n");
+			        }
 			    }
+			    
+			    searchTitleWindow.searchResultsTextArea.setText(resultsText.toString());
 			    
 			} catch (IllegalArgumentException error) {
 				//System.out.println(error.getMessage());

@@ -19,7 +19,7 @@ public class PrintAllBooksWindow extends JFrame {
 	JButton exitButton;
 	
 	public PrintAllBooksWindow(CreateMainWindow mainWindow) {
-		setTitle("Search for a book within the library's inventory");		//Set the frame's title
+		setTitle("Library Inventory");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
 		
 		setLayout(new GridBagLayout());
@@ -81,8 +81,8 @@ public class PrintAllBooksWindow extends JFrame {
 				0, 7, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		//pack();				//Auto size the program to fit everything
-		setSize(600, 600);
+		//setSize(600, 600);
+		pack();				//Auto size the program to fit everything
 		setVisible(true);
 	}
 	
