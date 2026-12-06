@@ -41,7 +41,13 @@ public class BorrowBookActions implements ActionListener {
 				
 				Library.LibraryInventory.remove(bookToBorrow);
 				Library.LibraryLendingInventory.add(bookToBorrow);
-			    
+				
+				JOptionPane.showMessageDialog(null,
+						"Book has been successfully borrowed:\n"
+						+ "Book ID: " + bookToBorrow.getId() + "\n"
+						+ "Book Title: " + bookToBorrow.getTitle() + "\n",
+						"Book Borrowed", JOptionPane.INFORMATION_MESSAGE);
+				
 			} catch (NumberFormatException error) {
 				//System.out.println("ID must contain valid integers.");
 				JOptionPane.showMessageDialog(null,
