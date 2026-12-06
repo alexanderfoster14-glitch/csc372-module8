@@ -41,8 +41,8 @@ public class ReturnBookActions implements ActionListener {
 				Library.LibraryLendingInventory.remove(bookToReturn);
 				
 				//Testing
-				System.out.println("Book moved to Inventory");
-				bookToReturn.printBookInfo();
+				//System.out.println("Book moved to Inventory");
+				//bookToReturn.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				System.out.println("ID must contain valid integers.");

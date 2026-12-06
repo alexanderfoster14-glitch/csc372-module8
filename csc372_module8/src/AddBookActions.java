@@ -56,8 +56,8 @@ public class AddBookActions implements ActionListener {
 				Library.LibraryInventory.add(newBook);
 				
 				//Testing
-				System.out.println("New book added");
-				newBook.printBookInfo();
+				//System.out.println("New book added");
+				//newBook.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				System.out.println("ID and Page Count must contain valid integers.");

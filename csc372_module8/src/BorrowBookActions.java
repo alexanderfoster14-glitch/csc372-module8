@@ -41,8 +41,8 @@ public class BorrowBookActions implements ActionListener {
 				Library.LibraryLendingInventory.add(bookToBorrow);
 				
 				//Testing
-				System.out.println("Book moved to Lending Inventory");
-				bookToBorrow.printBookInfo();
+				//System.out.println("Book moved to Lending Inventory");
+				//bookToBorrow.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
 				System.out.println("ID must contain valid integers.");

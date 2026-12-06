@@ -1,19 +1,21 @@
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
+import java.util.ArrayList;
 
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import javax.swing.JScrollPane;
 import javax.swing.JTextArea;
 
 public class PrintAllBooksWindow extends JFrame {
 	JLabel titleLabel;
-	JTextArea titleTextArea;
+	JTextArea libraryInventoryTextArea;
 	JButton searchTitleButton;
 	JTextArea instructionsTextArea;
 	JLabel searchResultsLabel;
-	JTextArea searchResultsTextArea;
+	JTextArea borrowedInventoryTextArea;
 	JButton exitButton;
 	
 	public PrintAllBooksWindow(CreateMainWindow mainWindow) {
@@ -43,30 +45,65 @@ public class PrintAllBooksWindow extends JFrame {
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		titleTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
-				"Enter book title here", true,
-				0, 2, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);
+		libraryInventoryTextArea = AddJTextArea.jTextArea(libraryInventoryTextArea, jPanel, panelConst,
+		        buildInventoryList(Library.LibraryInventory), false,
+		        0, 2, 1, GridBagConstraints.NONE,
+		        10, 10, 10, 10);
+		
+		libraryInventoryTextArea.setRows(8);
+		libraryInventoryTextArea.setColumns(20);
+		
+		panelConst.gridx = 0;
+		panelConst.gridy = 3;
+		jPanel.add(new JScrollPane(libraryInventoryTextArea), panelConst);
 		
 		//Library Borrowed Inventory ---------------------------------------------------
 		titleLabel = AddJLabel.jLabel(titleLabel, jPanel, panelConst,
 				"Library Borrowed Inventory: ",
-				0, 3, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);
-		
-		titleTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
-				"Enter book title here", true,
 				0, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
+		
+		borrowedInventoryTextArea = AddJTextArea.jTextArea(borrowedInventoryTextArea, jPanel, panelConst,
+		        buildInventoryList(Library.LibraryLendingInventory), false,
+		        0, 5, 1, GridBagConstraints.NONE,
+		        10, 10, 10, 10);
+		
+		panelConst.gridx = 0;
+		panelConst.gridy = 6;
+		jPanel.add(new JScrollPane(borrowedInventoryTextArea), panelConst);
+		
+		borrowedInventoryTextArea.setRows(8);
+		borrowedInventoryTextArea.setColumns(20);
 		
 		//Button to exit print all books window ------------------------------------
 		exitButton = AddJButton.jButton(exitButton, new PrintAllBooksActions(this), jPanel, panelConst,
 				"Exit Inventory Window",
-				0, 5, 2, GridBagConstraints.NONE,
+				0, 7, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//pack();				//Auto size the program to fit everything
-		setSize(600, 400);
+		setSize(600, 600);
 		setVisible(true);
+	}
+	
+	private String buildInventoryList(ArrayList<Book> inventory) {
+
+	    StringBuilder inventoryList = new StringBuilder();
+
+	    if (inventory.isEmpty()) {
+	        inventoryList.append("No books in this inventory.");
+	    } else {
+	        for (Book book : inventory) {
+
+	            inventoryList.append("Book ID: " + book.getId() + "\n");
+	            inventoryList.append("Title: " + book.getTitle() + "\n");
+	            inventoryList.append("Author: " + book.getAuthor() + "\n");
+	            inventoryList.append("ISBN: " + book.getIsbn() + "\n");
+	            inventoryList.append("Page Count: " + book.getPageCount() + "\n");
+	            inventoryList.append("-----------------------------\n");
+	        }
+	    }
+
+	    return inventoryList.toString();
 	}
 }
