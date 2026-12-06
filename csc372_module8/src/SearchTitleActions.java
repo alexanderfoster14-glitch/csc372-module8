@@ -39,6 +39,8 @@ public class SearchTitleActions implements ActionListener {
 			    System.out.println(error.getMessage());
 			}
 			
+		} else if (e.getSource() == searchTitleWindow.exitButton) {
+			searchTitleWindow.dispose();		
 		}
 	}
 	

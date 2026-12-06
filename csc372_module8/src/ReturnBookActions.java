@@ -50,6 +50,8 @@ public class ReturnBookActions implements ActionListener {
 			    System.out.println(error.getMessage());
 			}
 			
+		} else if (e.getSource() == returnBookWindow.exitButton) {
+			returnBookWindow.dispose();		
 		}
 	}
 	

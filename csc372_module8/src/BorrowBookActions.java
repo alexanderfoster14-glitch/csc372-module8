@@ -50,6 +50,8 @@ public class BorrowBookActions implements ActionListener {
 			    System.out.println(error.getMessage());
 			}
 			
+		} else if (e.getSource() == borrowBookWindow.exitButton) {
+			borrowBookWindow.dispose();		
 		}
 	}
 	

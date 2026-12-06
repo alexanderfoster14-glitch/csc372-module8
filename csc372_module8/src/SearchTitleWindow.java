@@ -14,6 +14,7 @@ public class SearchTitleWindow extends JFrame {
 	JTextArea instructionsTextArea;
 	JLabel searchResultsLabel;
 	JTextArea searchResultsTextArea;
+	JButton exitButton;
 	
 	public SearchTitleWindow(CreateMainWindow mainWindow) {
 		setTitle("Search for a book within the library's inventory");		//Set the frame's title
@@ -62,7 +63,13 @@ public class SearchTitleWindow extends JFrame {
 		searchResultsTextArea = AddJTextArea.jTextArea(searchResultsTextArea, jPanel, panelConst,
 				"Search results will populate here", false,
 				1, 3, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);		
+				10, 10, 10, 10);
+		
+		//Button to exit Add Book window ------------------------------------
+		exitButton = AddJButton.jButton(exitButton, new SearchTitleActions(this), jPanel, panelConst,
+				"Exit Add Book Window",
+				0, 7, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//pack();				//Auto size the program to fit everything
 		setSize(600, 400);

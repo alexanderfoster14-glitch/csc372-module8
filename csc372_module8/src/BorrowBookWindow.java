@@ -12,6 +12,7 @@ public class BorrowBookWindow extends JFrame {
 	JTextArea idTextArea;
 	JButton borrowBookButton;
 	JTextArea instructionsTextArea;
+	JButton exitButton;
 	
 	public BorrowBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Borrow a Book from the Library");		//Set the frame's title
@@ -48,7 +49,13 @@ public class BorrowBookWindow extends JFrame {
 		//Button to add book to inventory ------------------------------------
 		borrowBookButton = AddJButton.jButton(borrowBookButton, new BorrowBookActions(this), jPanel, panelConst,
 				"Borrow book",
-				0, 6, 2, GridBagConstraints.NONE,
+				0, 2, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//Button to exit Add Book window ------------------------------------
+		exitButton = AddJButton.jButton(exitButton, new BorrowBookActions(this), jPanel, panelConst,
+				"Exit Add Book Window",
+				0, 3, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		

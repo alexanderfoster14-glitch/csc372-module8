@@ -65,6 +65,8 @@ public class AddBookActions implements ActionListener {
 			    System.out.println(error.getMessage());
 			}
 			
+		} else if (e.getSource() == addBookWindow.exitButton) {
+			addBookWindow.dispose();		
 		}
 	}
 	

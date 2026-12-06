@@ -13,7 +13,7 @@ public class HelpActions implements ActionListener {
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == helpWindow.exitButton) {
-				helpWindow.exit(0);			
+				helpWindow.dispose();		
 		}
 	}
 	

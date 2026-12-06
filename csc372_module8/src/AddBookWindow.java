@@ -20,6 +20,7 @@ public class AddBookWindow extends JFrame {
 	JTextArea isbnTextArea;
 	JLabel pageCountLabel;
 	JTextArea pageCountTextArea;
+	JButton exitButton;
 	
 	public AddBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Add a New Book to the Library");		//Set the frame's title
@@ -103,6 +104,11 @@ public class AddBookWindow extends JFrame {
 				0, 6, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
+		//Button to exit Add Book window ------------------------------------
+		exitButton = AddJButton.jButton(exitButton, new AddBookActions(this), jPanel, panelConst,
+				"Exit Add Book Window",
+				0, 7, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//pack();				//Auto size the program to fit everything
 		setSize(600, 400);

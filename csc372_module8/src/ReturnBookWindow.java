@@ -12,6 +12,7 @@ public class ReturnBookWindow extends JFrame {
 	JTextArea idTextArea;
 	JButton returnBookButton;
 	JTextArea instructionsTextArea;
+	JButton exitButton;
 	
 	public ReturnBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Return a Book to the Library");		//Set the frame's title
@@ -48,7 +49,13 @@ public class ReturnBookWindow extends JFrame {
 		//Button to add book to inventory ------------------------------------
 		returnBookButton = AddJButton.jButton(returnBookButton, new ReturnBookActions(this), jPanel, panelConst,
 				"Return book",
-				0, 6, 2, GridBagConstraints.NONE,
+				0, 2, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
+		
+		//Button to exit Add Book window ------------------------------------
+		exitButton = AddJButton.jButton(exitButton, new ReturnBookActions(this), jPanel, panelConst,
+				"Exit Return Book Window",
+				0, 3, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		
