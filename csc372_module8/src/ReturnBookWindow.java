@@ -58,9 +58,8 @@ public class ReturnBookWindow extends JFrame {
 				0, 3, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		
-		//pack();				//Auto size the program to fit everything
-		setSize(600, 400);
+		//setSize(600, 400);
+		pack();				//Auto size the program to fit everything
 		setVisible(true);
 	}
 }

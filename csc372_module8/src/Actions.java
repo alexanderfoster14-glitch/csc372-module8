@@ -1,6 +1,8 @@
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
+import javax.swing.JOptionPane;
+
 public class Actions implements ActionListener{
 	
 	private CreateMainWindow mainWindow;
@@ -22,9 +24,11 @@ public class Actions implements ActionListener{
 		} else if (e.getSource() == mainWindow.searchTitleMenuItem) {
 			new SearchTitleWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.printAllBooksMenuItem) {
-			//Inventory.printAll(Library.LibraryInventory);
 			new PrintAllBooksWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.exitMenuItem) {
+			JOptionPane.showMessageDialog(null,
+					"Program exiting",
+					"Exiting", JOptionPane.INFORMATION_MESSAGE);
 			System.exit(0);
 		} else if (e.getSource() == mainWindow.helpMenuItem) {
 			new HelpWindow(mainWindow);
