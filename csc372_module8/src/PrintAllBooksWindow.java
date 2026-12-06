@@ -80,6 +80,10 @@ public class PrintAllBooksWindow extends JFrame {
 		
 		panelConst.gridx = 0;
 		panelConst.gridy = 6;
+		panelConst.gridwidth = 2;
+		panelConst.weightx = 1.0;
+		panelConst.weighty = 1.0;
+		panelConst.fill = GridBagConstraints.BOTH;
 		jPanel.add(new JScrollPane(borrowedInventoryTextArea), panelConst);
 		
 		borrowedInventoryTextArea.setRows(8);
