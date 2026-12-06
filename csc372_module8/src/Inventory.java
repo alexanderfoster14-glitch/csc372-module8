@@ -98,8 +98,25 @@ public class Inventory {
 	    return bookToBorrow;
 	}
 	
-	public void returnBook() {
-		
+	public Book returnBook(int bookID) {
+
+	    Book bookToReturn = null;
+
+	    for (Book book : Library.LibraryLendingInventory) {
+	        if (book.getId() == bookID) {
+	            bookToReturn = book;
+	            break;
+	        }
+	    }
+
+	    if (bookToReturn == null) {
+	        throw new IllegalArgumentException("No borrowed book found with that ID.");
+	    }
+
+	    Library.LibraryLendingInventory.remove(bookToReturn);
+	    Library.LibraryInventory.add(bookToReturn);
+
+	    return bookToReturn;
 	}
 	
 	public static void printAll(ArrayList<Book>arrayList) {
