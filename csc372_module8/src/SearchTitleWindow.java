@@ -67,7 +67,7 @@ public class SearchTitleWindow extends JFrame {
 		
 		//Button to exit Add Book window ------------------------------------
 		exitButton = AddJButton.jButton(exitButton, new SearchTitleActions(this), jPanel, panelConst,
-				"Exit Add Book Window",
+				"Exit Search Window",
 				0, 7, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		

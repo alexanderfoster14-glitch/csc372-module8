@@ -54,7 +54,7 @@ public class BorrowBookWindow extends JFrame {
 		
 		//Button to exit Add Book window ------------------------------------
 		exitButton = AddJButton.jButton(exitButton, new BorrowBookActions(this), jPanel, panelConst,
-				"Exit Add Book Window",
+				"Exit Borrow Book Window",
 				0, 3, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		

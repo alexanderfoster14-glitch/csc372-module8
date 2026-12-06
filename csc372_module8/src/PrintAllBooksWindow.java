@@ -60,8 +60,8 @@ public class PrintAllBooksWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		//Button to exit print all books window ------------------------------------
-		exitButton = AddJButton.jButton(exitButton, new Actions(this), jPanel, panelConst,
-				"Exit Add Book Window",
+		exitButton = AddJButton.jButton(exitButton, new PrintAllBooksActions(this), jPanel, panelConst,
+				"Exit Inventory Window",
 				0, 5, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
