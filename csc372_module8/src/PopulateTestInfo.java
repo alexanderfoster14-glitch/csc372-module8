@@ -84,5 +84,53 @@ public class PopulateTestInfo {
 		LibraryInventory.get(9).isbn = "123-456-7900";
 		LibraryInventory.get(9).pageCount = 110;
 		
+		//Book #11
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(10).id = 11;
+		LibraryInventory.get(10).title = "Dungeon Crawler Carl";
+		LibraryInventory.get(10).author = "Matt Dinniman";
+		LibraryInventory.get(10).isbn = "978-0593820254";
+		LibraryInventory.get(10).pageCount = 480;
+		
+		//Book #12
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(11).id = 12;
+		LibraryInventory.get(11).title = "Carl's Doomsday Scenario (Dungeon Crawler Carl, Book 2)";
+		LibraryInventory.get(11).author = "Matt Dinniman";
+		LibraryInventory.get(11).isbn = "978-0593820261";
+		LibraryInventory.get(11).pageCount = 382;
+		
+		//Book #13
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(12).id = 13;
+		LibraryInventory.get(12).title = "The Dungeon Anarchist's Cookbook (Dungeon Crawler Carl, Book 3)";
+		LibraryInventory.get(12).author = "Matt Dinniman";
+		LibraryInventory.get(12).isbn = "978-0593820285";
+		LibraryInventory.get(12).pageCount = 532;
+		
+		//Book #14
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(13).id = 14;
+		LibraryInventory.get(13).title = "We Are Legeon (We Are Bob)";
+		LibraryInventory.get(13).author = "Dennis E. Taylor";
+		LibraryInventory.get(13).isbn = "978-1-66822-157-0";
+		LibraryInventory.get(13).pageCount = 320;
+		
+		//Book #15
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(14).id = 15;
+		LibraryInventory.get(14).title = "For We Are Many (Bobiverse, Book 2)";
+		LibraryInventory.get(14).author = "Dennis E. Taylor";
+		LibraryInventory.get(14).isbn = "978-1668221594";
+		LibraryInventory.get(14).pageCount = 320;
+		
+		//Book #16
+		LibraryInventory.add(new Book());
+		LibraryInventory.get(15).id = 16;
+		LibraryInventory.get(15).title = "All These Worlds (Bobiverse, Book 3)";
+		LibraryInventory.get(15).author = "Dennis E. Taylor";
+		LibraryInventory.get(15).isbn = "978-1668221617";
+		LibraryInventory.get(15).pageCount = 288;
+		
 	}
 }
