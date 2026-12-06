@@ -41,6 +41,7 @@ public class BorrowBookActions implements ActionListener {
 			            error.getMessage(),
 			            "Input Error",
 			            JOptionPane.ERROR_MESSAGE);
+				
 			} catch (IllegalArgumentException error) {
 			    //System.out.println(error.getMessage());
 			    JOptionPane.showMessageDialog(null,
