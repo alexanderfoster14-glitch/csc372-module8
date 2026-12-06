@@ -30,8 +30,53 @@ import java.util.ArrayList;
 
 public class Inventory {
 	
-	public void addBook() {
-		
+	public Book addBook(String id, String title, String author, String isbn, String pageCount) {
+
+	    if (id.trim().isEmpty()) {
+	        throw new IllegalArgumentException("Book ID cannot be empty.");
+	    }
+
+	    if (title.trim().isEmpty()) {
+	        throw new IllegalArgumentException("Book title cannot be empty.");
+	    }
+
+	    if (author.trim().isEmpty()) {
+	        throw new IllegalArgumentException("Book author cannot be empty.");
+	    }
+
+	    if (isbn.trim().isEmpty()) {
+	        throw new IllegalArgumentException("ISBN cannot be empty.");
+	    }
+
+	    if (pageCount.trim().isEmpty()) {
+	        throw new IllegalArgumentException("Page count cannot be empty.");
+	    }
+
+	    //Change ID type and pagecount type to integers
+	    int bookID = Integer.parseInt(id.trim());
+	    int bookPageCount = Integer.parseInt(pageCount.trim());
+
+	    //Check whether ID already exists in library
+	    for (Book book : Library.LibraryInventory) {
+	        if (book.getId() == bookID) {
+	            throw new IllegalArgumentException("Book ID already exists in Inventory.");
+	        }
+	    }
+
+	    //Check whether ID already exists the lending inventory
+	    for (Book book : Library.LibraryLendingInventory) {
+	        if (book.getId() == bookID) {
+	            throw new IllegalArgumentException("Book ID already exists in Lending Inventory.");
+	        }
+	    }
+
+	    Book newBook = new Book(bookID, title.trim(), author.trim(),
+	                            isbn.trim(), bookPageCount);
+
+	    Library.LibraryInventory.add(newBook);
+
+	    return newBook;
+	    
 	}
 	
 	public void borrowBook() {

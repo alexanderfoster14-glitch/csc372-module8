@@ -14,7 +14,6 @@ public class BorrowBookActions implements ActionListener {
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == borrowBookWindow.borrowBookButton) {
-			//Check if book ID is duplicate
 			
 			String id = borrowBookWindow.idTextArea.getText();
 			
