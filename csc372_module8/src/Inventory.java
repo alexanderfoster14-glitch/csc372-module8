@@ -70,17 +70,32 @@ public class Inventory {
 	        }
 	    }
 
-	    Book newBook = new Book(bookID, title.trim(), author.trim(),
-	                            isbn.trim(), bookPageCount);
+	    Book newBook = new Book(bookID, title.trim(), author.trim(), isbn.trim(), bookPageCount);
 
 	    Library.LibraryInventory.add(newBook);
 
 	    return newBook;
-	    
 	}
 	
-	public void borrowBook() {
-		
+	public Book borrowBook(int bookID) {
+
+	    Book bookToBorrow = null;
+
+	    for (Book book : Library.LibraryInventory) {
+	        if (book.getId() == bookID) {
+	            bookToBorrow = book;
+	            break;
+	        }
+	    }
+
+	    if (bookToBorrow == null) {
+	        throw new IllegalArgumentException("No book found with that ID.");
+	    }
+
+	    Library.LibraryInventory.remove(bookToBorrow);
+	    Library.LibraryLendingInventory.add(bookToBorrow);
+
+	    return bookToBorrow;
 	}
 	
 	public void returnBook() {

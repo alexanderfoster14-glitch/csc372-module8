@@ -25,21 +25,15 @@ public class BorrowBookActions implements ActionListener {
 
 				int bookID = Integer.parseInt(id);
 				
-				Book bookToBorrow = null;
-				
-				for (Book book : Library.LibraryInventory) {
-				    if (book.getId() == bookID) {
-				        bookToBorrow = book;
-				        break;
-				    }
-				}
-				
-				if (bookToBorrow == null) {
-				    throw new IllegalArgumentException("No book found with that ID.");
-				}
-				
-				Library.LibraryInventory.remove(bookToBorrow);
-				Library.LibraryLendingInventory.add(bookToBorrow);
+				Inventory inventory = new Inventory();
+
+				Book bookToBorrow = inventory.borrowBook(bookID);
+
+				JOptionPane.showMessageDialog(null,
+				        "Book has been successfully borrowed:\n"
+				        + "Book ID: " + bookToBorrow.getId() + "\n"
+				        + "Book Title: " + bookToBorrow.getTitle() + "\n",
+				        "Book Borrowed", JOptionPane.INFORMATION_MESSAGE);
 				
 				JOptionPane.showMessageDialog(null,
 						"Book has been successfully borrowed:\n"
