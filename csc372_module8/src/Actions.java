@@ -26,7 +26,8 @@ public class Actions implements ActionListener{
 		} else if (e.getSource() == mainWindow.searchTitleMenuItem) {
 			new SearchTitleWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.printAllBooksMenuItem) {
-			Inventory.printAll(Library.LibraryInventory);		
+			//Inventory.printAll(Library.LibraryInventory);
+			new PrintAllBooksWindow(mainWindow);
 		} else if (e.getSource() == mainWindow.exitMenuItem) {
 			System.exit(0);
 		} else if (e.getSource() == mainWindow.helpMenuItem) {
