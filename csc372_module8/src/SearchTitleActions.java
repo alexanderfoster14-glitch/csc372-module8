@@ -2,6 +2,8 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.ArrayList;
 
+import javax.swing.JOptionPane;
+
 public class SearchTitleActions implements ActionListener {
 	
 	private SearchTitleWindow searchTitleWindow;
@@ -36,7 +38,11 @@ public class SearchTitleActions implements ActionListener {
 			    }
 			    
 			} catch (IllegalArgumentException error) {
-			    System.out.println(error.getMessage());
+				//System.out.println(error.getMessage());
+				JOptionPane.showMessageDialog(null,
+						error.getMessage(),
+						"Input Error",
+						JOptionPane.ERROR_MESSAGE);
 			}
 			
 		} else if (e.getSource() == searchTitleWindow.exitButton) {

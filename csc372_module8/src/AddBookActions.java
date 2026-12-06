@@ -1,6 +1,8 @@
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
+import javax.swing.JOptionPane;
+
 public class AddBookActions implements ActionListener {
 	
 	private AddBookWindow addBookWindow;
@@ -60,9 +62,17 @@ public class AddBookActions implements ActionListener {
 				//newBook.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
-				System.out.println("ID and Page Count must contain valid integers.");
+				//System.out.println("ID and Page Count must contain valid integers.");
+				JOptionPane.showMessageDialog(null,
+			            error.getMessage(),
+			            "Input Error",
+			            JOptionPane.ERROR_MESSAGE);
 			} catch (IllegalArgumentException error) {
-			    System.out.println(error.getMessage());
+			    //System.out.println(error.getMessage());
+			    JOptionPane.showMessageDialog(null,
+			            error.getMessage(),
+			            "Input Error",
+			            JOptionPane.ERROR_MESSAGE);
 			}
 			
 		} else if (e.getSource() == addBookWindow.exitButton) {

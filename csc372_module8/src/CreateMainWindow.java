@@ -82,19 +82,8 @@ public class CreateMainWindow extends JFrame {
 				0, 0, 2, GridBagConstraints.HORIZONTAL,
 				10, 10, 10, 10);
 		
-		//Program Message ---------------------------------------------------
-		programMessageLabel = AddJLabel.jLabel(programMessageLabel, jPanel, panelConst,
-				"Program message:",
-				0, 7, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);
-		
-		programMessageField = AddJTextArea.jTextArea(programMessageField, jPanel, panelConst,
-				"Program message",
-				1, 7, 1, GridBagConstraints.NONE,
-				10, 10, 10, 10);
-		
+		setSize(400, 200);
 		//pack();				//Auto size the program to fit everything
-		setSize(600, 400);
 		setVisible(true);
 	}
 }

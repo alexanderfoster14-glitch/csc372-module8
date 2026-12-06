@@ -1,6 +1,8 @@
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
+import javax.swing.JOptionPane;
+
 public class ReturnBookActions implements ActionListener {
 	
 	private ReturnBookWindow returnBookWindow;
@@ -17,24 +19,24 @@ public class ReturnBookActions implements ActionListener {
 			String id = returnBookWindow.idTextArea.getText();
 			
 			try {
-
-			    if (id.trim().isEmpty()) {
-			        throw new IllegalArgumentException("Book ID cannot be empty.");
+				
+				if (id.trim().isEmpty()) {
+			    	throw new IllegalArgumentException("Book ID cannot be empty.");
 			    }
 
-				int bookID = Integer.parseInt(id);
+			    int bookID = Integer.parseInt(id);
 				
 				Book bookToReturn = null;
 				
 				for (Book book : Library.LibraryLendingInventory) {
-				    if (book.getId() == bookID) {
-				        bookToReturn = book;
-				        break;
-				    }
+					if (book.getId() == bookID) {
+						bookToReturn = book;
+						break;
+					}
 				}
 				
 				if (bookToReturn == null) {
-				    throw new IllegalArgumentException("No borrowed book found with that ID.");
+					throw new IllegalArgumentException("No borrowed book found with that ID.");
 				}
 				
 				Library.LibraryInventory.add(bookToReturn);
@@ -45,9 +47,17 @@ public class ReturnBookActions implements ActionListener {
 				//bookToReturn.printBookInfo();
 			    
 			} catch (NumberFormatException error) {
-				System.out.println("ID must contain valid integers.");
+				//System.out.println("ID must contain valid integers.");
+				JOptionPane.showMessageDialog(null,
+						error.getMessage(),
+						"Input Error",
+						JOptionPane.ERROR_MESSAGE);
 			} catch (IllegalArgumentException error) {
-			    System.out.println(error.getMessage());
+				//System.out.println(error.getMessage());
+				JOptionPane.showMessageDialog(null,
+						error.getMessage(),
+						"Input Error",
+						JOptionPane.ERROR_MESSAGE);
 			}
 			
 		} else if (e.getSource() == returnBookWindow.exitButton) {

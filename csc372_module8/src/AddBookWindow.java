@@ -110,8 +110,8 @@ public class AddBookWindow extends JFrame {
 				0, 7, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		//pack();				//Auto size the program to fit everything
-		setSize(600, 400);
+		//setSize(600, 400);
+		pack();				//Auto size the program to fit everything
 		setVisible(true);
 	}
 }
