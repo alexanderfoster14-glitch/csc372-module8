@@ -55,14 +55,9 @@ public class PrintAllBooksWindow extends JFrame {
 		
 		panelConst.gridx = 0;
 		panelConst.gridy = 3;
-		
 		panelConst.gridwidth = 2;
-
-		// Allow the scroll window to grow
 		panelConst.weightx = 1.0;
 		panelConst.weighty = 1.0;
-
-		// Fill available space
 		panelConst.fill = GridBagConstraints.BOTH;
 		
 		jPanel.add(new JScrollPane(libraryInventoryTextArea), panelConst);
