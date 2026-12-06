@@ -15,5 +15,4 @@ public class HelpActions implements ActionListener {
 				helpWindow.dispose();		
 		}
 	}
-	
 }

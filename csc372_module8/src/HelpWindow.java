@@ -13,7 +13,6 @@ public class HelpWindow extends JFrame {
 	public HelpWindow(CreateMainWindow mainWindow) {
 		setTitle("Search for a book within the library's inventory");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------

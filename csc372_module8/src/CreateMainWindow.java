@@ -1,5 +1,3 @@
-
-
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 
@@ -28,7 +26,6 @@ public class CreateMainWindow extends JFrame {
 	public CreateMainWindow() {
 		setTitle("Library");							//Set the frame's title
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------

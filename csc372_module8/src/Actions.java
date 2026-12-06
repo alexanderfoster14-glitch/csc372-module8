@@ -13,7 +13,6 @@ public class Actions implements ActionListener{
 	
 	@Override
 	public void actionPerformed(ActionEvent e) {
-		
 		//Menu buttons
 		if (e.getSource() == mainWindow.addBookMenuItem) {
 			new AddBookWindow(mainWindow);
@@ -33,6 +32,5 @@ public class Actions implements ActionListener{
 		} else if (e.getSource() == mainWindow.helpMenuItem) {
 			new HelpWindow(mainWindow);
 		}
-		
 	}
 }

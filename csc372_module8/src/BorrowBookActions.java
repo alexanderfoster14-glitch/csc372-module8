@@ -14,34 +14,25 @@ public class BorrowBookActions implements ActionListener {
 	@Override
 	public void actionPerformed(ActionEvent e) {
 		if (e.getSource() == borrowBookWindow.borrowBookButton) {
-			
 			String id = borrowBookWindow.idTextArea.getText();
-			
 			try {
-
 			    if (id.trim().isEmpty()) {
 			        throw new IllegalArgumentException("Book ID cannot be empty.");
 			    }
-
 				int bookID = Integer.parseInt(id);
-				
 				Inventory inventory = new Inventory();
-
 				Book bookToBorrow = inventory.borrowBook(bookID);
-
 				JOptionPane.showMessageDialog(null,
 				        "Book has been successfully borrowed:\n"
 				        + "Book ID: " + bookToBorrow.getId() + "\n"
 				        + "Book Title: " + bookToBorrow.getTitle() + "\n",
 				        "Book Borrowed", JOptionPane.INFORMATION_MESSAGE);
-				
 			} catch (NumberFormatException error) {
 				//System.out.println("ID must contain valid integers.");
 				JOptionPane.showMessageDialog(null,
 			            error.getMessage(),
 			            "Input Error",
 			            JOptionPane.ERROR_MESSAGE);
-				
 			} catch (IllegalArgumentException error) {
 			    //System.out.println(error.getMessage());
 			    JOptionPane.showMessageDialog(null,
@@ -49,10 +40,8 @@ public class BorrowBookActions implements ActionListener {
 			            "Input Error",
 			            JOptionPane.ERROR_MESSAGE);
 			}
-			
 		} else if (e.getSource() == borrowBookWindow.exitButton) {
 			borrowBookWindow.dispose();		
 		}
 	}
-	
 }

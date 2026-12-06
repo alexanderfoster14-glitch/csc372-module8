@@ -9,23 +9,24 @@ import javax.swing.JTextArea;
 
 public class AddBookWindow extends JFrame {
 	JLabel idLabel;
-	JTextArea idTextArea;
-	JButton addBookButton;
-	JTextArea instructionsTextArea;
 	JLabel titleLabel;
-	JTextArea titleTextArea;
 	JLabel authorLabel;
-	JTextArea authorTextArea;
 	JLabel isbnLabel;
-	JTextArea isbnTextArea;
 	JLabel pageCountLabel;
+	
+	JTextArea instructionsTextArea;	
+	JTextArea idTextArea;
+	JTextArea titleTextArea;
+	JTextArea authorTextArea;
+	JTextArea isbnTextArea;
 	JTextArea pageCountTextArea;
+	
+	JButton addBookButton;
 	JButton exitButton;
 	
 	public AddBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Add New Book to the Library");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------
@@ -48,7 +49,6 @@ public class AddBookWindow extends JFrame {
 				"ID: ",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		idTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
 				"Enter book id here", true,
 				1, 1, 1, GridBagConstraints.NONE,
@@ -59,7 +59,6 @@ public class AddBookWindow extends JFrame {
 				"Title: ",
 				0, 2, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		titleTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
 				"Enter book title here", true,
 				1, 2, 1, GridBagConstraints.NONE,
@@ -70,7 +69,6 @@ public class AddBookWindow extends JFrame {
 				"Author: ",
 				0, 3, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		authorTextArea = AddJTextArea.jTextArea(authorTextArea, jPanel, panelConst,
 				"Enter book Author here", true,
 				1, 3, 1, GridBagConstraints.NONE,
@@ -81,7 +79,6 @@ public class AddBookWindow extends JFrame {
 				"ISBN: ",
 				0, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		isbnTextArea = AddJTextArea.jTextArea(isbnTextArea, jPanel, panelConst,
 				"Enter book ISBN here", true,
 				1, 4, 1, GridBagConstraints.NONE,
@@ -92,7 +89,6 @@ public class AddBookWindow extends JFrame {
 				"Page Count: ",
 				0, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		pageCountTextArea = AddJTextArea.jTextArea(pageCountTextArea, jPanel, panelConst,
 				"Enter book page count here", true,
 				1, 5, 1, GridBagConstraints.NONE,

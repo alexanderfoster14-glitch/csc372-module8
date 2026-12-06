@@ -1,5 +1,3 @@
-
-
 import java.awt.GridBagConstraints;
 import java.awt.Insets;
 import java.text.NumberFormat;

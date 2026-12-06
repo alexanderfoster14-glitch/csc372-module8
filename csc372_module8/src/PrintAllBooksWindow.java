@@ -46,20 +46,15 @@ public class PrintAllBooksWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		libraryInventoryTextArea = AddJTextArea.jTextArea(libraryInventoryTextArea, jPanel, panelConst,
-		        buildInventoryList(Library.LibraryInventory), false,
-		        0, 2, 1, GridBagConstraints.NONE,
-		        10, 10, 10, 10);
+				buildInventoryList(Library.LibraryInventory), false,
+				0, 2, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		libraryInventoryTextArea.setRows(8);
 		libraryInventoryTextArea.setColumns(20);
 		
 		panelConst.gridx = 0;
 		panelConst.gridy = 3;
-		panelConst.gridwidth = 2;
-		panelConst.weightx = 1.0;
-		panelConst.weighty = 1.0;
-		panelConst.fill = GridBagConstraints.BOTH;
-		
 		jPanel.add(new JScrollPane(libraryInventoryTextArea), panelConst);
 		
 		//Library Borrowed Inventory ---------------------------------------------------
@@ -69,16 +64,12 @@ public class PrintAllBooksWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		borrowedInventoryTextArea = AddJTextArea.jTextArea(borrowedInventoryTextArea, jPanel, panelConst,
-		        buildInventoryList(Library.LibraryLendingInventory), false,
-		        0, 5, 1, GridBagConstraints.NONE,
-		        10, 10, 10, 10);
+				buildInventoryList(Library.LibraryLendingInventory), false,
+				0, 5, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		panelConst.gridx = 0;
 		panelConst.gridy = 6;
-		panelConst.gridwidth = 2;
-		panelConst.weightx = 1.0;
-		panelConst.weighty = 1.0;
-		panelConst.fill = GridBagConstraints.BOTH;
 		jPanel.add(new JScrollPane(borrowedInventoryTextArea), panelConst);
 		
 		borrowedInventoryTextArea.setRows(8);
@@ -97,22 +88,21 @@ public class PrintAllBooksWindow extends JFrame {
 	
 	private String buildInventoryList(ArrayList<Book> inventory) {
 
-	    StringBuilder inventoryList = new StringBuilder();
+		StringBuilder inventoryList = new StringBuilder();
 
-	    if (inventory.isEmpty()) {
-	        inventoryList.append("No books in this inventory.");
-	    } else {
-	        for (Book book : inventory) {
+		if (inventory.isEmpty()) {
+			inventoryList.append("No books in this inventory.");
+		} else {
+			for (Book book : inventory) {
+				inventoryList.append("Book ID: " + book.getId() + "\n");
+				inventoryList.append("Title: " + book.getTitle() + "\n");
+				inventoryList.append("Author: " + book.getAuthor() + "\n");
+				inventoryList.append("ISBN: " + book.getIsbn() + "\n");
+				inventoryList.append("Page Count: " + book.getPageCount() + "\n");
+				inventoryList.append("-----------------------------\n");
+			}
+		}
 
-	            inventoryList.append("Book ID: " + book.getId() + "\n");
-	            inventoryList.append("Title: " + book.getTitle() + "\n");
-	            inventoryList.append("Author: " + book.getAuthor() + "\n");
-	            inventoryList.append("ISBN: " + book.getIsbn() + "\n");
-	            inventoryList.append("Page Count: " + book.getPageCount() + "\n");
-	            inventoryList.append("-----------------------------\n");
-	        }
-	    }
-
-	    return inventoryList.toString();
+		return inventoryList.toString();
 	}
 }

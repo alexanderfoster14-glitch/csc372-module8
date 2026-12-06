@@ -17,7 +17,6 @@ public class ReturnBookWindow extends JFrame {
 	public ReturnBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Return a Book to the Library");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------
@@ -40,7 +39,6 @@ public class ReturnBookWindow extends JFrame {
 				"ID: ",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		idTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
 				"Enter book id here", true,
 				1, 1, 1, GridBagConstraints.NONE,

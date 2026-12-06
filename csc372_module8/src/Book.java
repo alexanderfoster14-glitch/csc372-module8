@@ -1,4 +1,3 @@
-
 public class Book {
 	int id;
 	String title;
@@ -74,6 +73,5 @@ public class Book {
 				+ "Author: " + author + "\n"
 				+ "ISBN: " + isbn + "\n"
 				+ "Page Count: " + pageCount + "\n");
-	}	
-	
+	}
 }

@@ -17,7 +17,6 @@ public class BorrowBookWindow extends JFrame {
 	public BorrowBookWindow(CreateMainWindow mainWindow) {
 		setTitle("Borrow a Book from the Library");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------
@@ -40,7 +39,6 @@ public class BorrowBookWindow extends JFrame {
 				"ID: ",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		idTextArea = AddJTextArea.jTextArea(idTextArea, jPanel, panelConst,
 				"Enter book id here", true,
 				1, 1, 1, GridBagConstraints.NONE,

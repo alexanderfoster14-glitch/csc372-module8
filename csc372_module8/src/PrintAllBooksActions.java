@@ -15,5 +15,4 @@ public class PrintAllBooksActions implements ActionListener {
 			printAllBooksWindow.dispose();		
 		}
 	}
-	
 }

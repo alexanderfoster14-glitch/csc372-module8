@@ -20,7 +20,6 @@ public class SearchTitleWindow extends JFrame {
 	public SearchTitleWindow(CreateMainWindow mainWindow) {
 		setTitle("Search for a book within the library's inventory");		//Set the frame's title
 		setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);	//Set program to exit when the frame is closed
-		
 		setLayout(new GridBagLayout());
 		
 		//jPanel ---------------------------------------------
@@ -43,7 +42,6 @@ public class SearchTitleWindow extends JFrame {
 				"Title Search: ",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-		
 		titleTextArea = AddJTextArea.jTextArea(titleTextArea, jPanel, panelConst,
 				"Enter book title here", true,
 				1, 1, 1, GridBagConstraints.NONE,
@@ -66,7 +64,6 @@ public class SearchTitleWindow extends JFrame {
 
 		panelConst.gridx = 0;
 		panelConst.gridy = 4;
-
 		jPanel.add(new JScrollPane(searchResultsTextArea), panelConst);
 		
 		//Button to exit Add Book window ------------------------------------

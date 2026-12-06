@@ -1,4 +1,3 @@
-
 public class BorrowedBook {
 	int id;
 	String title;
@@ -74,9 +73,5 @@ public class BorrowedBook {
 				+ "Author: " + author + "\n"
 				+ "ISBN: " + isbn + "\n"
 				+ "Page Count: " + pageCount + "\n");
-	}
-	
-	
-	
-	
+	}	
 }

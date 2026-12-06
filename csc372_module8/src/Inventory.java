@@ -35,15 +35,15 @@ public class Inventory {
 	    if (id.trim().isEmpty()) {
 	        throw new IllegalArgumentException("Book ID cannot be empty.");
 	    }
-
+	    
 	    if (title.trim().isEmpty()) {
 	        throw new IllegalArgumentException("Book title cannot be empty.");
 	    }
-
+	    
 	    if (author.trim().isEmpty()) {
 	        throw new IllegalArgumentException("Book author cannot be empty.");
 	    }
-
+	    
 	    if (isbn.trim().isEmpty()) {
 	        throw new IllegalArgumentException("ISBN cannot be empty.");
 	    }
@@ -139,5 +139,4 @@ public class Inventory {
 	public int getMainInventoryCount(ArrayList<Book>arrayList) {
 		return arrayList.size();
 	}
-	
 }

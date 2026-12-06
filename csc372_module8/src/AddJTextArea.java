@@ -1,5 +1,3 @@
-
-
 import java.awt.GridBagConstraints;
 import java.awt.Insets;
 
@@ -22,7 +20,6 @@ public class AddJTextArea {
 			JPanel jPanel,
 			GridBagConstraints gridBagConstraints,
 			String textString) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -41,7 +38,6 @@ public class AddJTextArea {
 			String textString,
 			int gridx,
 			int gridy) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -64,7 +60,6 @@ public class AddJTextArea {
 			int gridx,
 			int gridy,
 			int gridwidth) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -90,7 +85,6 @@ public class AddJTextArea {
 			int gridy,
 			int gridwidth,
 			int fill) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -122,7 +116,6 @@ public class AddJTextArea {
 			int insetLeft,
 			int insetBottom,
 			int insetRight) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -156,7 +149,6 @@ public class AddJTextArea {
 			int insetLeft,
 			int insetBottom,
 			int insetRight) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(false);
@@ -194,7 +186,6 @@ public class AddJTextArea {
 			int insetLeft,
 			int insetBottom,
 			int insetRight) {
-		
 		JTextArea outputArea = new JTextArea();
 		outputArea.setText(textString);
 		outputArea.setEditable(setEditable);
